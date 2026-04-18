@@ -1,0 +1,25 @@
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 20px 0;
+}
+
+.loading-gif {
+  width: 100px;
+  height: 100px;
+}
+
+.loading-text {
+  margin-top: 10px;
+  font-size: 18px;
+  color: #fff;
+  animation: fade 1.5s infinite;
+}
+
+@keyframes fade {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
